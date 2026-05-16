@@ -1,0 +1,17 @@
+npm install swiper > Code For Terminal;
+
+<Swiper>
+    <SwiperSlide>
+        <img src="" />
+    </SwiperSlide>
+</Swiper>
+
+Քանի որ Օգտագործում ենք Ծրագրած Կոդեր,
+Նրանք Պետկ է Նստեն Համապատասխան Չափերով Մեր Նկարններին,
+
+import { Swiper, SwiperSlide } from "swiper/effect";
+import { Scrollbar } from "swiper/effect";
+
+import "swiper/css";
+import "swiper/css/scrollbar";
+import "swiper/css/navigation";
