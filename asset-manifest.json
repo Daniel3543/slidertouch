@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/slidertouch/static/css/main.df971b7d.css",
+    "main.js": "/slidertouch/static/js/main.bef5315f.js",
+    "static/media/1.jpg": "/slidertouch/static/media/1.2cfc9420dab918df5abd.jpg",
+    "static/media/5.jpg": "/slidertouch/static/media/5.f1eec56befad9df7140c.jpg",
+    "static/media/2.jpg": "/slidertouch/static/media/2.b10ad7211c9cb3c7c440.jpg",
+    "static/media/8.jpg": "/slidertouch/static/media/8.dea90d9a5afeb516f670.jpg",
+    "static/media/3.jpg": "/slidertouch/static/media/3.bcaebbcf6c81c84aa692.jpg",
+    "static/media/7.jpg": "/slidertouch/static/media/7.f3044092e982935d937f.jpg",
+    "static/media/9.jpg": "/slidertouch/static/media/9.3cdb51c341e9c1f85742.jpg",
+    "static/media/4.jpg": "/slidertouch/static/media/4.82a34a23e0a16d2330e8.jpg",
+    "static/media/6.jpg": "/slidertouch/static/media/6.82a34a23e0a16d2330e8.jpg",
+    "index.html": "/slidertouch/index.html",
+    "main.df971b7d.css.map": "/slidertouch/static/css/main.df971b7d.css.map",
+    "main.bef5315f.js.map": "/slidertouch/static/js/main.bef5315f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df971b7d.css",
+    "static/js/main.bef5315f.js"
+  ]
+}
